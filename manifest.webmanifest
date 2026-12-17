@@ -1,0 +1,20 @@
+{
+  "id": "/",
+  "name": "Pottery Master 3D",
+  "short_name": "Pottery 3D",
+  "description": "Realistic 3D pottery crafting simulation with clay physics, painting studio, career mode, and competitions.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#12161D",
+  "theme_color": "#14181F",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
