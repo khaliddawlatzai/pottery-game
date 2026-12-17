@@ -1,0 +1,15 @@
+{
+  "appId": "com.potterymaster3d.studio",
+  "appName": "Pottery Master 3D",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": false,
+    "backgroundColor": "#12161D"
+  },
+  "plugins": {
+    "AdMob": {
+      "appId": "ca-app-pub-3940256099942544~3347511713"
+    }
+  }
+}

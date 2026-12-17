@@ -1,0 +1,6 @@
+{
+  "name": "Pottery World: Pharaoh Edition",
+  "description": "A mobile-first 3D ancient Egyptian pottery crafting studio, personal gallery, marketplace, and competition hub.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
